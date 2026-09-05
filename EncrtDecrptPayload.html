@@ -454,7 +454,7 @@
           <button class="btn ghost sm" id="resetKeyBtn" type="button" style="text-transform:none;letter-spacing:0;">Reset to default</button>
         </label>
         <input type="password" id="key" placeholder="Enter secret key" spellcheck="false" autocomplete="off">
-        <div class="key-note">passphrase = key.substring(2, len-4) → <b id="derivedKey">—</b></div>
+        <div class="key-note">passphrase = key.substring(15, len-10) → <b id="derivedKey">—</b></div>
       </div>
 
       <div style="display:flex;flex-direction:column;flex:1;min-height:0;">
@@ -528,7 +528,7 @@
      Config — same key / derivation as the original tool
      ===================================================================== */
   var DEFAULT_KEY = 'usrnsqlgwcgwjjknighuxldm';
-  var deriveKey = function (k) { return k.substring(2, k.length - 4); };
+  var deriveKey = function (k) { return k.substring(15, k.length - 10); };
 
   var SAMPLE = {
     requestId: "REQ-2026-0042",
